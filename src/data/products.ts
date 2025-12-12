@@ -1,0 +1,155 @@
+export interface Product {
+  id: string
+  title: string
+  price: number
+  description: string
+  category: string
+  image: string
+  rating?: number
+  reviews?: number
+  brand?: string
+}
+
+export const PRODUCTS: Product[] = [
+  {
+    id: '1',
+    title: 'Wireless Headphones',
+    price: 79.99,
+    description: 'High-quality wireless headphones with noise cancellation and 30-hour battery life.',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop',
+    rating: 4.5,
+    reviews: 128,
+    brand: 'AudioTech',
+  },
+  {
+    id: '2',
+    title: 'Smart Watch',
+    price: 199.99,
+    description: 'Feature-rich smartwatch with heart rate monitor, GPS, and 7-day battery life.',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop',
+    rating: 4.7,
+    reviews: 256,
+    brand: 'TechPro',
+  },
+  {
+    id: '3',
+    title: 'Backpack',
+    price: 49.99,
+    description: 'Durable and spacious backpack perfect for travel and everyday use.',
+    category: 'Accessories',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop',
+    rating: 4.3,
+    reviews: 89,
+    brand: 'TravelGear',
+  },
+  {
+    id: '4',
+    title: 'USB-C Cable',
+    price: 12.99,
+    description: 'Fast charging USB-C cable with 10,000+ bend durability.',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1625948515291-69613efd103f?w=400&h=400&fit=crop',
+    rating: 4.4,
+    reviews: 342,
+    brand: 'CablePro',
+  },
+  {
+    id: '5',
+    title: 'Phone Case',
+    price: 24.99,
+    description: 'Protective phone case with shock absorption and sleek design.',
+    category: 'Accessories',
+    image: 'https://images.unsplash.com/photo-1592286927505-1fed6a4e9c94?w=400&h=400&fit=crop',
+    rating: 4.6,
+    reviews: 512,
+    brand: 'ProtectTech',
+  },
+  {
+    id: '6',
+    title: 'Wireless Charger',
+    price: 34.99,
+    description: 'Fast wireless charging pad compatible with all Qi-enabled devices.',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400&h=400&fit=crop',
+    rating: 4.5,
+    reviews: 198,
+    brand: 'ChargePro',
+  },
+  {
+    id: '7',
+    title: 'Screen Protector',
+    price: 9.99,
+    description: 'Tempered glass screen protector with 9H hardness rating.',
+    category: 'Accessories',
+    image: 'https://images.unsplash.com/photo-1607174355091-e51efa2ddf11?w=400&h=400&fit=crop',
+    rating: 4.2,
+    reviews: 267,
+    brand: 'GlassGuard',
+  },
+  {
+    id: '8',
+    title: 'Portable SSD',
+    price: 149.99,
+    description: '1TB portable SSD with USB 3.1 interface and 550MB/s speed.',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1588675196546-355a9af681be?w=400&h=400&fit=crop',
+    rating: 4.8,
+    reviews: 445,
+    brand: 'StoragePro',
+  },
+  {
+    id: '9',
+    title: 'Camera Tripod',
+    price: 39.99,
+    description: 'Lightweight aluminum tripod with 360° ball head and carry bag.',
+    category: 'Accessories',
+    image: 'https://images.unsplash.com/photo-1610944326990-95fb1e6a9b6e?w=400&h=400&fit=crop',
+    rating: 4.4,
+    reviews: 176,
+    brand: 'PhotoGear',
+  },
+  {
+    id: '10',
+    title: 'Desk Lamp',
+    price: 44.99,
+    description: 'LED desk lamp with adjustable brightness and color temperature.',
+    category: 'Home',
+    image: 'https://images.unsplash.com/photo-1565636192335-14f31c3f3a47?w=400&h=400&fit=crop',
+    rating: 4.6,
+    reviews: 234,
+    brand: 'LightWorks',
+  },
+  {
+    id: '11',
+    title: 'Keyboard',
+    price: 89.99,
+    description: 'Mechanical keyboard with RGB lighting and custom switches.',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1587829191301-72dd32f47cda?w=400&h=400&fit=crop',
+    rating: 4.7,
+    reviews: 389,
+    brand: 'KeyMaster',
+  },
+  {
+    id: '12',
+    title: 'Computer Mouse',
+    price: 59.99,
+    description: 'Ergonomic wireless mouse with precision tracking and long battery life.',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop',
+    rating: 4.5,
+    reviews: 301,
+    brand: 'MousePro',
+  },
+]
+
+export const CATEGORIES = ['Electronics', 'Accessories', 'Home', 'All']
+export const PRICE_RANGES = [
+  { label: 'Under $25', min: 0, max: 25 },
+  { label: '$25 - $50', min: 25, max: 50 },
+  { label: '$50 - $100', min: 50, max: 100 },
+  { label: '$100 - $200', min: 100, max: 200 },
+  { label: 'Over $200', min: 200, max: Infinity },
+]
